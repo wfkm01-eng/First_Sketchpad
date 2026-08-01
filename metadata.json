@@ -1,0 +1,6 @@
+{
+  "name": "SketchPad",
+  "description": "A simple, fast, and fun drawing app designed for everyone to doodle, sketch, and create beautiful symmetrical masterpieces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
